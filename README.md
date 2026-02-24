@@ -1,5 +1,7 @@
 ![banner](./banner.jpg)
 
+<!-- Profile README -->
+
 # Hey, I'm Jelte 🌴
 
 **AI-first Frontend Engineer** · Founder of [Stellar Web Development](https://stellar-web.dev)
