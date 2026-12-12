@@ -1,4 +1,7 @@
-![banner](./banner.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+  <img src="./banner-light.svg" alt="Jelte Homminga: frontend and React Native engineer, accessibility, Claude Code" width="100%">
+</picture>
 
 # Hey, I'm Jelte
 
@@ -26,6 +29,11 @@ Frontend and React Native engineer. I build accessible, fast apps for European e
 | [MUI codemod](https://github.com/mui/material-ui/pull/49574) | CLI starts again with yargs 18 | 9.6.0 |
 | [Storybook for React Native](https://github.com/storybookjs/react-native/pull/953) | Works with react-native-url-polyfill v4 | v11.0.0 |
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./mui-keyboard-fix-still.png">
+  <img src="./mui-keyboard-fix.webp" alt="Before and after: pressing Tab from Next month skipped the MUI X date grid, and now lands on the 11th." width="560">
+</picture>
+
 How I work on these: [How my fixes got into React Native and MUI](https://stellar-web.dev/blog/my-fixes-in-react-native-and-mui)
 
 ### Things I built
@@ -37,16 +45,22 @@ How I work on these: [How my fixes got into React Native and MUI](https://stella
 | [stellar-web.dev](https://github.com/jeltehomminga/stellar-portfolio) | My site and blog. Next.js, Tailwind, dark mode |
 | [CourtScout](https://github.com/jeltehomminga/v0-padel-club-availability) | Padel court finder for Bali, from v0 prototype to daily use |
 
-### Writing
+<details>
+<summary><b>Writing</b></summary>
 
 - [How my fixes got into React Native and MUI](https://stellar-web.dev/blog/my-fixes-in-react-native-and-mui)
 - [I let an AI agent film my pull requests](https://stellar-web.dev/blog/ai-video-studio-pr-clips)
 - [Stop screenshotting Figma](https://stellar-web.dev/blog/figma-pixel-perfect-with-ai)
 - [You might not need an MCP](https://stellar-web.dev/blog/you-might-not-need-an-mcp)
 
-### Stack
+</details>
+
+<details>
+<summary><b>Stack</b></summary>
 
 TypeScript · React · Next.js · React Native · Expo · Tailwind / NativeWind · Storybook · Testing Library · Jest · Cypress · Claude Code
+
+</details>
 
 ---
 
